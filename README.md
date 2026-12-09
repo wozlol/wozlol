@@ -30,11 +30,11 @@ Newest first. Dates for older builds are when the build was first posted on woz.
 | 2026-07-02 | [double_space_fix_macOS](https://github.com/wozlol/double_space_fix_macOS) | Mac Tools | My Macbook pro M3 constantly double-spaces and no amount of removing and cleaning the spacebar has fixed it, nor can any settings. |
 | 2026-05-09 | [arduinoboy-RP2040-USB_MIDI_Host](https://github.com/wozlol/arduinoboy-RP2040-USB_MIDI_Host) | Music Hardware | A new version of the Game Boy MIDI adaptor with both a usb device port and now a usb host port as well. |
 | 2026-04-29 | [woz_gba_midi](https://github.com/wozlol/woz_gba_midi) | Music Hardware | MIDI controller hardware, synth rom & uploader for the Game Boy Advance, no cartridge necessary! |
-| 2026-03-28 | [AdventureLit](https://github.com/wozlol/AdventureLit) | Web Apps | app to explore literature interactively. |
+| 2026-03-28 | [AdventureLit](https://github.com/wozlol/AdventureLit) | Web Apps | App to explore literature interactively. |
 | 2026-03-25 | [arpnmidi](https://github.com/wozlol/arpnmidi) | Music Hardware | MIDI router, arpeggiator, looper, expression, key finder & multitool via RP2040. |
 | 2026-03-22 | [StraightLineDrag](https://github.com/wozlol/StraightLineDrag) | Mac Tools | MacOS hotkey ability to drag the mouse in a perfectly straight line, drawing perfect lines in any software at any time. |
-| 2020-03-30 | [mouse-wiggler](https://github.com/wozlol/mouse-wiggler) | Gadgets | The computer thinks it's a USB mouse. |
-| 2020-01-30 | [ultrasonic-expression-pedal](https://github.com/wozlol/ultrasonic-expression-pedal) | Music Hardware | Also known as the Dance-to-Wah Adaptor. |
+| 2020-03-30 | [mouse-wiggler](https://github.com/wozlol/mouse-wiggler) | Gadgets | A Pro Micro that pretends to be a USB mouse and jiggles the cursor so a work computer won't go to sleep. |
+| 2020-01-30 | [ultrasonic-expression-pedal](https://github.com/wozlol/ultrasonic-expression-pedal) | Music Hardware | The Dance-to-Wah Adaptor, an ultrasonic sensor that moves a guitar effects expression pedal through a homemade opto isolator. |
 | 2020-01-25 | [easy-midi-translator](https://github.com/wozlol/easy-midi-translator) | Music Hardware | A MIDI translator box for easy octave up, transposing or channel filtering, programmable over USB. |
 | 2019-12-16 | [force-sensor-expression](https://github.com/wozlol/force-sensor-expression) | Music Hardware | A prototype pressure sensor you can build yourself, for expressive MIDI control. |
 | 2019-11-18 | [mini-midi-sensor](https://github.com/wozlol/mini-midi-sensor) | Music Hardware | An optical distance sensor MIDI controller, played inside a conch shell, to control a filter, wah or muffle live. |
