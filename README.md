@@ -43,7 +43,7 @@
 | [ARPnMIDI](https://github.com/wozlol/arpnmidi) | RP2040 MIDI router, arpeggiator, looper and key finder |
 | [Loopanini](https://github.com/wozlol/loopanini) | Automatic audio looper firmware for the M5CoreS3 |
 | [PGB-1 Sound Module](https://github.com/wozlol/WNM-PGB1-firmware-multivoice-soundmodule-optimized) | Multivoice sound module firmware for the PGB-1 pocket groovebox |
-| [Dance-to-Wah Adaptor](https://github.com/wozlol/ultrasonic-expression-pedal) | Ultrasonic sensor that moves an expression pedal |
+| [Dance-to-Wah Adaptor](https://github.com/wozlol/ultrasonic-expression-pedal) | Ultrasonic distance sensor that moves an expression pedal |
 | [Easy MIDI Translator](https://github.com/wozlol/easy-midi-translator) | Octave, transpose and channel filter box |
 | [Force Sensor Expression](https://github.com/wozlol/force-sensor-expression) | Pressure sensor for expressive MIDI control |
 | [Mini MIDI Sensor](https://github.com/wozlol/mini-midi-sensor) | Distance sensor MIDI controller played inside a conch shell |
