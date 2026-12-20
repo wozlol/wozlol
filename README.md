@@ -1,49 +1,84 @@
-# Joseph Wozniak
+# Joseph Wozniak · [woz.lol](https://woz.lol)
 
-Music hardware, gadgets and tools. Build write-ups and products are at [woz.lol](https://woz.lol), and builds are also on [Hackaday.io](https://hackaday.io/projects/hacker/881888).
+**Electronics for Art. Teaching Sand to Think, For You.** Music hardware, Mac tools and gadgets. Builds are also on [Hackaday.io](https://hackaday.io/projects/hacker/881888).
 
-## Repositories
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/wozlol/Foxwizard"><img src="thumbs/foxwizard.jpg" alt="FoxWizard"></a><br><b><a href="https://github.com/wozlol/Foxwizard">FoxWizard</a></b><br>Pocket MIDI router, looper and arpeggiator.</td>
+<td width="33%" valign="top"><a href="https://github.com/wozlol/Uphora"><img src="thumbs/uphora.jpg" alt="Uphora"></a><br><b><a href="https://github.com/wozlol/Uphora">Uphora</a></b><br>Free WYSIWYG Markdown editor for Mac.</td>
+<td width="33%" valign="top"><a href="https://github.com/wozlol/CassiopeiaESP"><img src="thumbs/cassiopeiaesp.jpg" alt="CassiopeiaESP"></a><br><b><a href="https://github.com/wozlol/CassiopeiaESP">CassiopeiaESP</a></b><br>A Casio A-11 turned into an ESP32-S3 pocket computer.</td>
+</tr>
+<tr>
+<td valign="top"><a href="https://github.com/wozlol/grode-road"><img src="thumbs/grode-road.jpg" alt="Grode Road"></a><br><b><a href="https://github.com/wozlol/grode-road">Grode Road</a></b><br>Procedural neon driving and flying game.</td>
+<td valign="top"><a href="https://github.com/wozlol/arduinoboy-RP2040-USB_MIDI_Host"><img src="thumbs/arduinoboy-host.jpg" alt="Arduinoboy Host Edition"></a><br><b><a href="https://github.com/wozlol/arduinoboy-RP2040-USB_MIDI_Host">Arduinoboy Host Edition</a></b><br>Game Boy MIDI adaptor with USB host and device ports.</td>
+<td valign="top"><a href="https://github.com/wozlol/woz_gba_midi"><img src="thumbs/gba-midi.jpg" alt="GBA MIDI 2"></a><br><b><a href="https://github.com/wozlol/woz_gba_midi">GBA MIDI 2</a></b><br>MIDI synth and uploader for the Game Boy Advance, no cartridge needed.</td>
+</tr>
+</table>
 
-Newest first. Dates for older builds are when the build was first posted on woz.lol.
+### Music Hardware
 
-| Date | Repository | Category | Description |
-|---|---|---|---|
-| 2026-11-27 | [Uphora](https://github.com/wozlol/Uphora) | Mac Tools | Small native Mac editor for Markdown and plain text. |
-| 2026-11-26 | [CassiopeiaESP](https://github.com/wozlol/CassiopeiaESP) | Pocket Computer | A Casio A-11 turned into a pocket computer: ESP32-S3 SSH terminal, offline library with pictures, media viewer, and Tailscale remote access. |
-| 2026-11-24 | [housing-calculator](https://github.com/wozlol/housing-calculator) | Web Apps | Housing calculator, live at [woz.lol/housing](https://woz.lol/housing). |
-| 2026-11-18 | [09-prj-loreal-routine-builder](https://github.com/wozlol/09-prj-loreal-routine-builder) | Coursework | Course project. |
-| 2026-11-11 | [08-prj-loreal-chatbot](https://github.com/wozlol/08-prj-loreal-chatbot) | Coursework | Course project. |
-| 2026-11-09 | [National-Geographic-Part-2](https://github.com/wozlol/National-Geographic-Part-2) | Coursework | Course project. |
-| 2026-11-08 | [revenant-remote-ir](https://github.com/wozlol/revenant-remote-ir) | Gadgets | IR remote router, relay and repeater with a Bluetooth keyboard adaptor, on the M5StickS3. |
-| 2026-11-03 | [07-nasa-space-explorer](https://github.com/wozlol/07-nasa-space-explorer) | Coursework | Course project. |
-| 2026-10-21 | [pss](https://github.com/wozlol/pss) | Paranormal | Paranormal Sensor Station. |
-| 2026-10-19 | [05-charity-water-game-prototype](https://github.com/wozlol/05-charity-water-game-prototype) | Coursework | Course project. |
-| 2026-10-01 | [EscapeGame](https://github.com/wozlol/EscapeGame) | Games | Educational Main Idea Reading Game Based on Haunted Mansions and a Teachers Pay Teachers slidedeck by McNeal Teaches for educational non commercial use only. |
-| 2026-09-28 | [WD-LL5-JavaScript](https://github.com/wozlol/WD-LL5-JavaScript) | Coursework | Course project. |
-| 2026-09-28 | [05-prj-intel-event-check-in](https://github.com/wozlol/05-prj-intel-event-check-in) | Coursework | Course project. |
-| 2026-09-25 | [WNM-PGB1-firmware-multivoice-soundmodule-optimized](https://github.com/wozlol/WNM-PGB1-firmware-multivoice-soundmodule-optimized) | Music Hardware | The open-source pocket groovebox. |
-| 2026-09-19 | [loopanini](https://github.com/wozlol/loopanini) | Music Hardware | M5CoreS3 Firmware for a Automatic Audio Looper build on an AmySynth derived foundation. |
-| 2026-09-16 | [03-prj-intel-localization](https://github.com/wozlol/03-prj-intel-localization) | Coursework | Course project. |
-| 2026-09-10 | [02-prj-intel-sustainability](https://github.com/wozlol/02-prj-intel-sustainability) | Coursework | Course project. |
-| 2026-08-25 | [01-prj-personal-site](https://github.com/wozlol/01-prj-personal-site) | Coursework | Course project. |
-| 2026-08-07 | [Foxwizard](https://github.com/wozlol/Foxwizard) | Music Hardware | FoxWizard pocket MIDI router, looper and arpeggiator. |
-| 2026-07-02 | [double_space_fix_macOS](https://github.com/wozlol/double_space_fix_macOS) | Mac Tools | My Macbook pro M3 constantly double-spaces and no amount of removing and cleaning the spacebar has fixed it, nor can any settings. |
-| 2026-05-09 | [arduinoboy-RP2040-USB_MIDI_Host](https://github.com/wozlol/arduinoboy-RP2040-USB_MIDI_Host) | Music Hardware | A new version of the Game Boy MIDI adaptor with both a usb device port and now a usb host port as well. |
-| 2026-04-29 | [woz_gba_midi](https://github.com/wozlol/woz_gba_midi) | Music Hardware | MIDI controller hardware, synth rom & uploader for the Game Boy Advance, no cartridge necessary! |
-| 2026-03-28 | [AdventureLit](https://github.com/wozlol/AdventureLit) | Web Apps | App to explore literature interactively. |
-| 2026-03-25 | [arpnmidi](https://github.com/wozlol/arpnmidi) | Music Hardware | MIDI router, arpeggiator, looper, expression, key finder & multitool via RP2040. |
-| 2026-03-22 | [StraightLineDrag](https://github.com/wozlol/StraightLineDrag) | Mac Tools | MacOS hotkey ability to drag the mouse in a perfectly straight line, drawing perfect lines in any software at any time. |
-| 2020-03-30 | [mouse-wiggler](https://github.com/wozlol/mouse-wiggler) | Gadgets | A Pro Micro that pretends to be a USB mouse and jiggles the cursor so a work computer won't go to sleep. |
-| 2020-01-30 | [ultrasonic-expression-pedal](https://github.com/wozlol/ultrasonic-expression-pedal) | Music Hardware | The Dance-to-Wah Adaptor, an ultrasonic sensor that moves a guitar effects expression pedal through a homemade opto isolator. |
-| 2020-01-25 | [easy-midi-translator](https://github.com/wozlol/easy-midi-translator) | Music Hardware | A MIDI translator box for easy octave up, transposing or channel filtering, programmable over USB. |
-| 2019-12-16 | [force-sensor-expression](https://github.com/wozlol/force-sensor-expression) | Music Hardware | A prototype pressure sensor you can build yourself, for expressive MIDI control. |
-| 2019-11-18 | [mini-midi-sensor](https://github.com/wozlol/mini-midi-sensor) | Music Hardware | An optical distance sensor MIDI controller, played inside a conch shell, to control a filter, wah or muffle live. |
-| 2019-11-09 | [midi-plugstrip](https://github.com/wozlol/midi-plugstrip) | Music Hardware | A MIDI controlled plugstrip for haunted lamps synced to the beat. |
-| 2019-10-24 | [game-controller-midi](https://github.com/wozlol/game-controller-midi) | Music Hardware | A live MIDI interface stuffed into the controller from a toy helicopter that squirted water. |
-| 2019-10-11 | [jam-map](https://github.com/wozlol/jam-map) | Music Hardware | Jam Map shows the MIDI notes being played on a touchscreen, as a keyboard layout and as guitar tab. |
-| 2019-10-01 | [led-blinky-guitar](https://github.com/wozlol/led-blinky-guitar) | Music Hardware | Twelve LEDs in a Squier II electric guitar, triggered by a magnetometer that detects movement like a compass, so the sparkle matches the player's moves. |
-| 2019-02-02 | [boss-dr202-sync-pulse](https://github.com/wozlol/boss-dr202-sync-pulse) | Music Hardware | The Boss DR-202 now outputs a sync pulse compatible with Pocket Operators, Volcas and the Zoom GX1on looper sync mod. |
-| 2019-01-27 | [zoom-gx1on-sync-pulse](https://github.com/wozlol/zoom-gx1on-sync-pulse) | Music Hardware | Syncs the looper in a Zoom GX1on to a drum machine. |
-| 2018-12-27 | [calculator-knob-buddy](https://github.com/wozlol/calculator-knob-buddy) | Gadgets | An old calculator gets new life as a computer sidekick, with knob action, handy number pasting and an OLED screen. |
-| 2018-10-21 | [timex-synth](https://github.com/wozlol/timex-synth) | Music Hardware | A 1982 Timex Sinclair 1000 computer with its brain replaced by a Pro Micro, plus a PT2399 karaoke reverb chip and a built-in DI. |
-| 2018-09-18 | [garbage-mixer](https://github.com/wozlol/garbage-mixer) | Music Hardware | A USB MIDI controller and mouse built from salvaged knobs and sliders in a thick cardboard box, wired with vintage UNIVAC wire. |
+| | |
+|---|---|
+| [FoxWizard](https://github.com/wozlol/Foxwizard) | Pocket MIDI router, looper and arpeggiator |
+| [Noface](https://github.com/wozlol/noface) | MIDI keyboard built on a Yamaha PSS-A70 keybed |
+| [Arduinoboy Host Edition](https://github.com/wozlol/arduinoboy-RP2040-USB_MIDI_Host) | Game Boy MIDI adaptor with USB host and device ports |
+| [GBA MIDI 2](https://github.com/wozlol/woz_gba_midi) | MIDI synth and uploader for the Game Boy Advance |
+| [ARPnMIDI](https://github.com/wozlol/arpnmidi) | RP2040 MIDI router, arpeggiator, looper and key finder |
+| [Loopanini](https://github.com/wozlol/loopanini) | Automatic audio looper firmware for the M5CoreS3 |
+| [PGB-1 Sound Module](https://github.com/wozlol/WNM-PGB1-firmware-multivoice-soundmodule-optimized) | Multivoice sound module firmware for the PGB-1 pocket groovebox |
+| [Dance-to-Wah Adaptor](https://github.com/wozlol/ultrasonic-expression-pedal) | Ultrasonic sensor that moves an expression pedal |
+| [Easy MIDI Translator](https://github.com/wozlol/easy-midi-translator) | Octave, transpose and channel filter box |
+| [Force Sensor Expression](https://github.com/wozlol/force-sensor-expression) | Pressure sensor for expressive MIDI control |
+| [Mini MIDI Sensor](https://github.com/wozlol/mini-midi-sensor) | Distance sensor MIDI controller played inside a conch shell |
+| [MIDI Plugstrip](https://github.com/wozlol/midi-plugstrip) | MIDI controlled power strip for lamps synced to the beat |
+| [Game Controller MIDI](https://github.com/wozlol/game-controller-midi) | MIDI interface inside a toy helicopter controller |
+| [Jam Map](https://github.com/wozlol/jam-map) | Touchscreen that shows MIDI notes as keys and guitar tab |
+| [LED Blinky Guitar](https://github.com/wozlol/led-blinky-guitar) | Guitar LEDs that sparkle with the player's moves |
+| [Boss DR-202 Sync Pulse](https://github.com/wozlol/boss-dr202-sync-pulse) | Pocket Operator and Volca sync from a DR-202 |
+| [Zoom GX1on Sync Pulse](https://github.com/wozlol/zoom-gx1on-sync-pulse) | Syncs the GX1on looper to a drum machine |
+| [Timex Synth](https://github.com/wozlol/timex-synth) | 1982 Timex Sinclair 1000 rebuilt as a synth with reverb |
+| [Garbage Mixer](https://github.com/wozlol/garbage-mixer) | MIDI controller and mouse from salvaged knobs in a cardboard box |
+
+### Mac Tools
+
+| | |
+|---|---|
+| [Uphora](https://github.com/wozlol/Uphora) | Free WYSIWYG Markdown editor for Mac |
+| [Note Lantern](https://github.com/wozlol/note-lantern) | Lets Claude Code, Codex and Gemini CLI read your Apple Notes |
+| [StraightLineDrag](https://github.com/wozlol/StraightLineDrag) | Hotkey that drags the mouse in a perfectly straight line |
+| [Double Space Fix](https://github.com/wozlol/double_space_fix_macOS) | Stops a worn spacebar from typing two spaces |
+| [Homebrew Tap](https://github.com/wozlol/homebrew-tap) | Homebrew installs for these Mac apps |
+
+### Pocket Computers and Gadgets
+
+| | |
+|---|---|
+| [CassiopeiaESP](https://github.com/wozlol/CassiopeiaESP) | Casio A-11 pocket computer with SSH, a library and Tailscale |
+| [Revenant Remote IR](https://github.com/wozlol/revenant-remote-ir) | IR remote router and Bluetooth keyboard adaptor on the M5StickS3 |
+| [Mouse Wiggler](https://github.com/wozlol/mouse-wiggler) | USB mouse that keeps a work computer awake |
+| [Calculator Knob Buddy](https://github.com/wozlol/calculator-knob-buddy) | Old calculator reborn as a knob and number pad sidekick |
+| [Paranormal Sensor Station](https://github.com/wozlol/pss) | Sensor station for paranormal investigation |
+
+### Games
+
+| | |
+|---|---|
+| [Grode Road](https://github.com/wozlol/grode-road) | Procedural neon driving and flying game for handhelds and the web |
+| [Bucket Master](https://github.com/wozlol/charity-water-game-prototype) | Browser game for charity: water |
+| [Escape Game](https://github.com/wozlol/EscapeGame) | Haunted mansion reading game for the classroom |
+
+### Web Apps
+
+| | |
+|---|---|
+| [Housing Calculator](https://github.com/wozlol/housing-calculator) | Las Vegas family housing and partners planning calculator |
+| [AdventureLit](https://github.com/wozlol/AdventureLit) | Explore literature interactively |
+| [L'Oréal Routine Builder](https://github.com/wozlol/loreal-routine-builder) | Personalized beauty routines from AI |
+| [L'Oréal Chatbot](https://github.com/wozlol/loreal-chatbot) | Beauty advisor chatbot |
+| [Space Explorer](https://github.com/wozlol/nasa-space-explorer) | NASA Astronomy Pictures of the Day for any date range |
+| [Country Explorer](https://github.com/wozlol/National-Geographic-Part-2) | Look up any country and ask a field guide |
+| [Summit Check-In](https://github.com/wozlol/intel-event-check-in) | Event check-in that counts attendees by team |
+| [Event Welcome Center](https://github.com/wozlol/WD-LL5-JavaScript) | Visitor welcome page in plain JavaScript |
+| [Intel Localization](https://github.com/wozlol/intel-localization) | The sustainability timeline in other languages, with right-to-left layout |
+| [Intel Sustainability](https://github.com/wozlol/intel-sustainability) | Interactive sustainability timeline |
+| [Personal Site](https://github.com/wozlol/personal-site) | Electronics for Art portfolio |
