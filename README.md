@@ -12,7 +12,7 @@
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/wozlol/nasa-space-explorer"><img src="thumbs/brand-nasa.jpg" alt="NASA Space Explorer"></a><br><b><a href="https://github.com/wozlol/nasa-space-explorer">NASA Space Explorer</a></b><br>Astronomy Pictures of the Day for any date range.</td>
-<td valign="top"><a href="https://github.com/wozlol/National-Geographic-Part-2"><img src="thumbs/brand-natgeo.jpg" alt="National Geographic Country Explorer"></a><br><b><a href="https://github.com/wozlol/National-Geographic-Part-2">National Geographic Country Explorer</a></b><br>Look up any country and ask a field guide, answered from Wikipedia with no AI.</td>
+<td valign="top"><a href="https://github.com/wozlol/National-Geographic-Part-2"><img src="thumbs/brand-natgeo.jpg" alt="National Geographic Country Explorer"></a><br><b><a href="https://github.com/wozlol/National-Geographic-Part-2">National Geographic Country Explorer</a></b><br>Look up any country and ask a field guide, with instant answers from Wikipedia.</td>
 <td valign="top"><a href="https://github.com/wozlol/charity-water-game-prototype"><img src="thumbs/brand-charity-water.jpg" alt="charity: water Bucket Master"></a><br><b><a href="https://github.com/wozlol/charity-water-game-prototype">charity: water Bucket Master</a></b><br>Browser game about filling buckets with clean water.</td>
 </tr>
 </table>
