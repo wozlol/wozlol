@@ -22,7 +22,7 @@
 <table>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/wozlol/Foxwizard"><img src="thumbs/foxwizard.jpg" alt="FoxWizard"></a><br><b><a href="https://github.com/wozlol/Foxwizard">FoxWizard</a></b><br>Pocket MIDI router, looper and arpeggiator.</td>
-<td width="33%" valign="top"><a href="https://github.com/wozlol/Uphora"><img src="thumbs/uphora.jpg" alt="Uphora"></a><br><b><a href="https://github.com/wozlol/Uphora">Uphora</a></b><br>Free WYSIWYG Markdown editor for Mac.</td>
+<td width="33%" valign="top"><a href="https://github.com/wozlol/Uphora"><img src="thumbs/uphora.jpg" alt="Uphora"></a><br><b><a href="https://github.com/wozlol/Uphora">Uphora</a></b><br>Free WYSIWYG .md file Markdown editor for Mac.</td>
 <td width="33%" valign="top"><a href="https://github.com/wozlol/CassiopeiaESP"><img src="thumbs/cassiopeiaesp.jpg" alt="CassiopeiaESP"></a><br><b><a href="https://github.com/wozlol/CassiopeiaESP">CassiopeiaESP</a></b><br>A Casio A-11 turned into an ESP32-S3 pocket computer.</td>
 </tr>
 <tr>
@@ -60,7 +60,7 @@
 
 | | |
 |---|---|
-| [Uphora](https://github.com/wozlol/Uphora) | Free WYSIWYG Markdown editor for Mac |
+| [Uphora](https://github.com/wozlol/Uphora) | Free WYSIWYG .md file Markdown editor for Mac |
 | [Note Lantern](https://github.com/wozlol/note-lantern) | Lets Claude Code, Codex and Gemini CLI read your Apple Notes |
 | [StraightLineDrag](https://github.com/wozlol/StraightLineDrag) | Hotkey that drags the mouse in a perfectly straight line |
 | [Double Space Fix](https://github.com/wozlol/double_space_fix_macOS) | Stops a worn spacebar from typing two spaces |
