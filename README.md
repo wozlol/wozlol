@@ -6,13 +6,13 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/wozlol/loreal-routine-builder"><img src="thumbs/brand-loreal.jpg" alt="L'Oréal Routine Builder"></a><br><b><a href="https://github.com/wozlol/loreal-routine-builder">L'Oréal Routine Builder</a></b><br>Pick products, get a personalized routine from AI.</td>
-<td width="33%" valign="top"><a href="https://github.com/wozlol/intel-sustainability"><img src="thumbs/brand-intel.jpg" alt="Intel Sustainability Through the Ages"></a><br><b><a href="https://github.com/wozlol/intel-sustainability">Intel Sustainability Through the Ages</a></b><br>Interactive timeline of milestones and strategy.</td>
+<td width="33%" valign="top"><a href="https://github.com/wozlol/intel-sustainability"><img src="thumbs/brand-intel.jpg" alt="Intel Sustainability Through the Ages"></a><br><b><a href="https://github.com/wozlol/intel-sustainability">Intel Sustainability Through the Ages</a></b><br>Interactive timeline of Intel milestones and strategy.</td>
 <td width="33%" valign="top"><a href="https://github.com/wozlol/housing-calculator"><img src="thumbs/brand-housing.jpg" alt="Las Vegas Housing Calculator"></a><br><b><a href="https://github.com/wozlol/housing-calculator">Las Vegas Housing Calculator</a></b><br>Family housing and partners planning for city, county and nonprofit teams.</td>
+<td width="33%" valign="top"><a href="https://github.com/wozlol/loreal-routine-builder"><img src="thumbs/brand-loreal.jpg" alt="L'Oréal Routine Builder"></a><br><b><a href="https://github.com/wozlol/loreal-routine-builder">L'Oréal Routine Builder</a></b><br>Pick products, get a personalized routine from AI.</td>
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/wozlol/nasa-space-explorer"><img src="thumbs/brand-nasa.jpg" alt="NASA Space Explorer"></a><br><b><a href="https://github.com/wozlol/nasa-space-explorer">NASA Space Explorer</a></b><br>Astronomy Pictures of the Day for any date range.</td>
-<td valign="top"><a href="https://github.com/wozlol/National-Geographic-Part-2"><img src="thumbs/brand-natgeo.jpg" alt="National Geographic Country Explorer"></a><br><b><a href="https://github.com/wozlol/National-Geographic-Part-2">National Geographic Country Explorer</a></b><br>Look up any country and ask a field guide.</td>
+<td valign="top"><a href="https://github.com/wozlol/intel-event-check-in"><img src="thumbs/brand-intel-checkin.jpg" alt="Intel Event Check-In"></a><br><b><a href="https://github.com/wozlol/intel-event-check-in">Intel Event Check-In</a></b><br>Sustainability Summit check-in that counts attendees by team toward a goal.</td>
 <td valign="top"><a href="https://github.com/wozlol/charity-water-game-prototype"><img src="thumbs/brand-charity-water.jpg" alt="charity: water Bucket Master"></a><br><b><a href="https://github.com/wozlol/charity-water-game-prototype">charity: water Bucket Master</a></b><br>Browser game about filling buckets with clean water.</td>
 </tr>
 </table>
