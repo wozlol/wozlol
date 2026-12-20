@@ -6,7 +6,7 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/wozlol/National-Geographic-Part-2"><img src="thumbs/brand-natgeo.jpg" alt="National Geographic Country Explorer"></a><br><b><a href="https://github.com/wozlol/National-Geographic-Part-2">National Geographic Country Explorer</a></b><br>Token-free chatbot magic. Ask about any country, get instant answers from Wikipedia.</td>
+<td width="33%" valign="top"><a href="https://github.com/wozlol/National-Geographic-Part-2"><img src="thumbs/brand-natgeo.jpg" alt="National Geographic Halucination-Proof Token-Free Instant Lightweight Chatbot"></a><br><b><a href="https://github.com/wozlol/National-Geographic-Part-2">National Geographic Halucination-Proof Token-Free Instant Lightweight Chatbot</a></b><br>Country Explorer is a chatbot that answers instantly, spends zero AI tokens, and gives the same answer every time, no hallucinations possible.</td>
 <td width="33%" valign="top"><a href="https://github.com/wozlol/intel-sustainability"><img src="thumbs/brand-intel.jpg" alt="Intel Sustainability Through the Ages"></a><br><b><a href="https://github.com/wozlol/intel-sustainability">Intel Sustainability Through the Ages</a></b><br>Interactive timeline of Intel milestones and strategy.</td>
 <td width="33%" valign="top"><a href="https://github.com/wozlol/loreal-routine-builder"><img src="thumbs/brand-loreal.jpg" alt="L'Oréal Routine Builder"></a><br><b><a href="https://github.com/wozlol/loreal-routine-builder">L'Oréal Routine Builder</a></b><br>Pick products, get a personalized routine from AI.</td>
 </tr>
