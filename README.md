@@ -72,7 +72,7 @@
 |---|---|
 | [CassiopeiaESP](https://github.com/wozlol/CassiopeiaESP) | Casio A-11 pocket computer with SSH, a library and Tailscale |
 | [Revenant Remote IR](https://github.com/wozlol/revenant-remote-ir) | IR remote router and Bluetooth keyboard adaptor on the M5StickS3 |
-| [Mouse Wiggler](https://github.com/wozlol/mouse-wiggler) | USB mouse that keeps a work computer awake |
+| [Mouse Wiggler](https://github.com/wozlol/mouse-wiggler) | USB mouse that keeps a work computer awake (I came up with this before it was a common product!) |
 | [Calculator Knob Buddy](https://github.com/wozlol/calculator-knob-buddy) | Old calculator reborn as a knob and number pad sidekick |
 | [Paranormal Sensor Station](https://github.com/wozlol/pss) | Sensor station for paranormal investigation |
 
