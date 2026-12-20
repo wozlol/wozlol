@@ -49,7 +49,7 @@
 | [Mini MIDI Sensor](https://github.com/wozlol/mini-midi-sensor) | Distance sensor MIDI controller played inside a conch shell |
 | [MIDI Plugstrip](https://github.com/wozlol/midi-plugstrip) | MIDI controlled power strip for lamps synced to the beat |
 | [Game Controller MIDI](https://github.com/wozlol/game-controller-midi) | MIDI interface inside a toy helicopter controller |
-| [Jam Map](https://github.com/wozlol/jam-map) | Touchscreen that shows MIDI notes as keys and guitar tab |
+| [Jam Map](https://github.com/wozlol/jam-map) | Helper box with a big screen to show MIDI notes as keys and guitar tab to follow along |
 | [LED Blinky Guitar](https://github.com/wozlol/led-blinky-guitar) | Guitar LEDs that sparkle with the player's moves |
 | [Boss DR-202 Sync Pulse](https://github.com/wozlol/boss-dr202-sync-pulse) | Pocket Operator and Volca sync from a DR-202 |
 | [Zoom GX1on Sync Pulse](https://github.com/wozlol/zoom-gx1on-sync-pulse) | Syncs the GX1on looper to a drum machine |
